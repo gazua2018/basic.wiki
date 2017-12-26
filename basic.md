@@ -1,6 +1,4 @@
-# 기초
-
-2017-12-27 ~
+# Basic
 
 ## 참석자
  + 브라이언(ryun2018)
@@ -8,11 +6,46 @@
  + 수()
 
 ## 진행 순서
+ * I/O
+ * DS(Stack)
+   - [스택](https://www.acmicpc.net/problem/10828)
+     + |상태|이름|slink|vlink|
+       |-|-|-|-|
+       |[x]|브라이언|www.naver.com||
+       |[x]|윤|||
+       |[x]|수|||
+
+   - [괄호](https://www.acmicpc.net/problem/9012)
+   - [쇠막대기](https://www.acmicpc.net/problem/10799)
+   - [에디터](https://www.acmicpc.net/problem/1406)
+ * DS1(Queue)
+   - [큐](https://www.acmicpc.net/problem/10845)
+   - [조세퍼스](https://www.acmicpc.net/problem/1158)
+ * DS1(Dequeue)
+   - [덱](https://www.acmicpc.net/problem/10866)
+ * DS1(String)
+   - [알파벳 개수](https://www.acmicpc.net/problem/10808)
+   - [알파벳 찾기](https://www.acmicpc.net/problem/10809)
+   - [문자열 분석](https://www.acmicpc.net/problem/10820)
+   - [단어 길이 재기](https://www.acmicpc.net/problem/2743)
+   - [ROT13](https://www.acmicpc.net/problem/11655)
+   - [네수](https://www.acmicpc.net/problem/10824)
+   - [접미사 배열](https://www.acmicpc.net/problem/11656)
+ * DP1
+ * Math1
+ * Sort
+ * Graph1
+ * Tree1
+
 
 
 
 ## 참고자료
-캡쳐 앱 : oCam http://ohsoft.net/kor/ocam/intro.php?cate=1002
+캡쳐 앱(oCam) : http://ohsoft.net/kor/ocam/intro.php?cate=1002
+
 코딩 음악 : https://youtu.be/0r6C3z3TEKw?list=RDQMvszCsCcYi5c
+
 코딩 타이핑 : http://www.speedcoder.net/lessons/#
+
 데이터 : https://www.kaggle.com
+
