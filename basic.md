@@ -22,7 +22,7 @@
 
 ## DS1_Stack
   * [스택](https://www.acmicpc.net/problem/10828)
-    - [x] |하륜| [slink](www.naver.com) | [vlink]() |
+    - [x] |하륜| [slink](https://gist.github.com/brianrobo/7b927b1f36c70790a379663009fb7c2d) | [vlink](https://youtu.be/i2tsdmsPlBA?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
     - [ ] |대윤| [slink]() | [vlink]() |
     - [ ] |양수| [slink]() | [vlink]() |
   * [괄호](https://www.acmicpc.net/problem/9012)
