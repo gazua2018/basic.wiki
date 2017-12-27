@@ -1,19 +1,15 @@
 # Basic
 
 ## 참석자
- + 브라이언(ryun2018)
- + 윤()
- + 수()
+ + 하륜(ryun2018)
+ + 대윤()
+ + 양수()
 
 ## 진행 순서
  * I/O
  * DS(Stack)
    - [스택](https://www.acmicpc.net/problem/10828)
-     + |상태|이름|slink|vlink|
-       |-|-|-|-|
-       |[x]|브라이언|www.naver.com||
-       |[x]|윤|||
-       |[x]|수|||
+     + [x] |하륜| [slink]() | [vlink]() |
 
    - [괄호](https://www.acmicpc.net/problem/9012)
    - [쇠막대기](https://www.acmicpc.net/problem/10799)
