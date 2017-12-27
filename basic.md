@@ -5,9 +5,21 @@
  + 대윤()
  + 양수()
 
-## 진행 순서
- * I/O
- * DS(Stack)
+## 항목(ToC)
+ * [I/O](#I/O)
+ * [DS1(Stack)](#ds1_stack)
+ * [DS1(Queue)](#ds1_queue)
+ * [DS1(Dequeue)](#ds1_deque)
+ * [DS1(String)](#ds1_string))
+ * [DP1](#dp1)
+ * [Math1](#math1)
+ * [Sort](#sort)
+ * [Graph1](#graph1)
+ * [Tree1](#tree1)
+
+## I/O
+
+## DS1_Stack
    - [스택](https://www.acmicpc.net/problem/10828)
      + [x] |하륜| [slink](www.naver.com) | [vlink]() |
      + [ ] |대윤| [slink]() | [vlink]() |
@@ -16,12 +28,13 @@
    - [괄호](https://www.acmicpc.net/problem/9012)
    - [쇠막대기](https://www.acmicpc.net/problem/10799)
    - [에디터](https://www.acmicpc.net/problem/1406)
- * DS1(Queue)
+
+## DS1_Queue
    - [큐](https://www.acmicpc.net/problem/10845)
    - [조세퍼스](https://www.acmicpc.net/problem/1158)
- * DS1(Dequeue)
+## DS1_Deque
    - [덱](https://www.acmicpc.net/problem/10866)
- * DS1(String)
+## DS1_String
    - [알파벳 개수](https://www.acmicpc.net/problem/10808)
    - [알파벳 찾기](https://www.acmicpc.net/problem/10809)
    - [문자열 분석](https://www.acmicpc.net/problem/10820)
@@ -29,13 +42,16 @@
    - [ROT13](https://www.acmicpc.net/problem/11655)
    - [네수](https://www.acmicpc.net/problem/10824)
    - [접미사 배열](https://www.acmicpc.net/problem/11656)
- * DP1
- * Math1
- * Sort
- * Graph1
- * Tree1
 
+## DP1
 
+## Math1
+
+## Sort
+
+## Graph1
+
+## Tree1
 
 
 ## 참고자료
