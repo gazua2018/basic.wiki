@@ -1,9 +1,9 @@
 # Basic
 
 ## 참석자
- * 하륜(ryun2018)
- * 대윤()
- * 양수()
+ * 하륜
+ * 대윤
+ * 양수
 
 ## 항목(ToC)
  * [I/O](#io)
@@ -55,34 +55,16 @@
     - [ ] |양수| [slink]() | [vlink]() |
 
 ## DS1_String
-  * [알파벳 개수](https://www.acmicpc.net/problem/10808)
-    - [ ] |하륜| [slink]() | [vlink]() |
-    - [ ] |대윤| [slink]() | [vlink]() |
-    - [ ] |양수| [slink]() | [vlink]() |
-  * [알파벳 찾기](https://www.acmicpc.net/problem/10809)
-    - [ ] |하륜| [slink]() | [vlink]() |
-    - [ ] |대윤| [slink]() | [vlink]() |
-    - [ ] |양수| [slink]() | [vlink]() |
-  * [문자열 분석](https://www.acmicpc.net/problem/10820)
-    - [ ] |하륜| [slink]() | [vlink]() |
-    - [ ] |대윤| [slink]() | [vlink]() |
-    - [ ] |양수| [slink]() | [vlink]() |
+  * ~~[알파벳 개수](https://www.acmicpc.net/problem/10808)~~
+  * ~~[알파벳 찾기](https://www.acmicpc.net/problem/10809)~~
+  * ~~[문자열 분석](https://www.acmicpc.net/problem/10820)~~
   * [단어 길이 재기](https://www.acmicpc.net/problem/2743)
     - [ ] |하륜| [slink]() | [vlink]() |
     - [ ] |대윤| [slink]() | [vlink]() |
     - [ ] |양수| [slink]() | [vlink]() |
-  * [ROT13](https://www.acmicpc.net/problem/11655)
-    - [ ] |하륜| [slink]() | [vlink]() |
-    - [ ] |대윤| [slink]() | [vlink]() |
-    - [ ] |양수| [slink]() | [vlink]() |
-  * [네수](https://www.acmicpc.net/problem/10824)
-    - [ ] |하륜| [slink]() | [vlink]() |
-    - [ ] |대윤| [slink]() | [vlink]() |
-    - [ ] |양수| [slink]() | [vlink]() |
-  * [접미사 배열](https://www.acmicpc.net/problem/11656)
-    - [ ] |하륜| [slink]() | [vlink]() |
-    - [ ] |대윤| [slink]() | [vlink]() |
-    - [ ] |양수| [slink]() | [vlink]() |
+  * ~~[ROT13](https://www.acmicpc.net/problem/11655)~~
+  * ~~[네수](https://www.acmicpc.net/problem/10824)~~
+  * ~~[접미사 배열](https://www.acmicpc.net/problem/11656)~~
 
 ## DP1
 
