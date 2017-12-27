@@ -9,7 +9,9 @@
  * I/O
  * DS(Stack)
    - [스택](https://www.acmicpc.net/problem/10828)
-     + [x] |하륜| [slink]() | [vlink]() |
+     + [x] |하륜| [slink](www.naver.com) | [vlink]() |
+     + [ ] |대윤| [slink]() | [vlink]() |
+     + [ ] |양수| [slink]() | [vlink]() |
 
    - [괄호](https://www.acmicpc.net/problem/9012)
    - [쇠막대기](https://www.acmicpc.net/problem/10799)
