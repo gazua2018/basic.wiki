@@ -26,7 +26,7 @@
     - [ ] |대윤| [slink]() | [vlink]() |
     - [ ] |양수| [slink]() | [vlink]() |
   * [괄호](https://www.acmicpc.net/problem/9012)
-    - [ ] |하륜| [slink]() | [vlink]() |
+    - [x] |하륜| [slink](https://gist.github.com/brianrobo/e7a399202b40437cc965aeb1f2c0d377) | [vlink](https://youtu.be/eCj4-68OPFc?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
     - [ ] |대윤| [slink]() | [vlink]() |
     - [ ] |양수| [slink]() | [vlink]() |
   * [쇠막대기](https://www.acmicpc.net/problem/10799)
