@@ -30,7 +30,7 @@
     - [ ] |대윤| [slink]() | [vlink]() |
     - [ ] |양수| [slink]() | [vlink]() |
   * [쇠막대기](https://www.acmicpc.net/problem/10799)
-    - [ ] |하륜| [slink]() | [vlink]() |
+    - [X] |하륜| [slink](https://gist.github.com/brianrobo/acc00fddfb6d83c73ebbc882c4d1c4c5) | [vlink](https://youtu.be/RywwFpbpbMU?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
     - [ ] |대윤| [slink]() | [vlink]() |
     - [ ] |양수| [slink]() | [vlink]() |
   * [에디터](https://www.acmicpc.net/problem/1406)
