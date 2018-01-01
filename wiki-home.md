@@ -34,7 +34,7 @@
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * [에디터](https://www.acmicpc.net/problem/1406)
-    - [ ] |륜| [slink]() | [vlink]() |
+    - [x] |륜| [slink](https://gist.github.com/brianrobo/0ab4fd9e38c2296fb0599b0ad3b09135) | [vlink](https://youtu.be/n6yoi7sauC8?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
 
