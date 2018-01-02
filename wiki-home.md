@@ -40,7 +40,7 @@
 
 ## DS1_Queue
   * [큐](https://www.acmicpc.net/problem/10845)
-    - [ ] |륜| [slink](https://gist.github.com/brianrobo/8188d49d9d326051ef6870d5a56ba3eb) | [vlink](https://youtu.be/oFUfF535XqU) |
+    - [x] |륜| [slink](https://gist.github.com/brianrobo/8188d49d9d326051ef6870d5a56ba3eb) | [vlink](https://youtu.be/oFUfF535XqU) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * [조세퍼스](https://www.acmicpc.net/problem/1158)
