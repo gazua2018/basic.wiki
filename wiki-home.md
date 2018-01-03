@@ -44,7 +44,7 @@
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * [조세퍼스](https://www.acmicpc.net/problem/1158)
-    - [ ] |륜| [slink]() | [vlink]() |
+    - [X] |륜| [slink](https://gist.github.com/brianrobo/0d31cd6276b746ceea26b49616f7d131) | [vlink](https://youtu.be/DVKX8kBKXgw) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
 
