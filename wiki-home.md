@@ -50,7 +50,7 @@
 
 ## DS1_Deque
   * [덱](https://www.acmicpc.net/problem/10866)
-    - ~~[ ] |륜| [slink]() | [vlink]() |~~
+    - [ ] ~~|륜| [slink]() | [vlink]() |~~
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
 
