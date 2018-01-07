@@ -68,7 +68,7 @@
 
 ## DP1
   * [1로 만들기](https://www.acmicpc.net/problem/1463)
-    - [ ] |륜| [slink](https://gist.github.com/brianrobo/ea9acacdb9b143af1e26ec2f79e1d7a5) | [vlink](https://youtu.be/1cjux5lJgOg) |
+    - [x] |륜| [slink](https://gist.github.com/brianrobo/ea9acacdb9b143af1e26ec2f79e1d7a5) | [vlink](https://youtu.be/1cjux5lJgOg) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [X] |수| [slink](https://gist.github.com/yangsoochoi/58f2168c3b79de04eed476222efd42f9) | [vlink]() |
   * [2xn 타일링](https://www.acmicpc.net/problem/11726)
