@@ -59,7 +59,7 @@
   * ~~[알파벳 찾기](https://www.acmicpc.net/problem/10809)~~
   * ~~[문자열 분석](https://www.acmicpc.net/problem/10820)~~
   * [단어 길이 재기](https://www.acmicpc.net/problem/2743)
-    - [ ] |륜| [slink]() | [vlink]() |
+    - [ ] |륜| [slink](https://gist.github.com/brianrobo/9dc3f7f9db50ab773bdbbad28f0bb05d) | [vlink](https://youtu.be/YrCgKrtiUKE) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * ~~[ROT13](https://www.acmicpc.net/problem/11655)~~
