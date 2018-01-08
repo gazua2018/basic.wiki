@@ -22,11 +22,11 @@
 
 ## DS1_Stack
   * [스택](https://www.acmicpc.net/problem/10828)
-    - [x] |륜| [slink](https://gist.github.com/brianrobo/7b927b1f36c70790a379663009fb7c2d) | [vlink](https://youtu.be/i2tsdmsPlBA?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
+    - [X] |륜| [slink](https://gist.github.com/brianrobo/7b927b1f36c70790a379663009fb7c2d) | [vlink](https://youtu.be/i2tsdmsPlBA?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * [괄호](https://www.acmicpc.net/problem/9012)
-    - [x] |륜| [slink](https://gist.github.com/brianrobo/e7a399202b40437cc965aeb1f2c0d377) | [vlink](https://youtu.be/eCj4-68OPFc?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
+    - [X] |륜| [slink](https://gist.github.com/brianrobo/e7a399202b40437cc965aeb1f2c0d377) | [vlink](https://youtu.be/eCj4-68OPFc?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * [쇠막대기](https://www.acmicpc.net/problem/10799)
@@ -34,13 +34,13 @@
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * [에디터](https://www.acmicpc.net/problem/1406)
-    - [x] |륜| [slink](https://gist.github.com/brianrobo/0ab4fd9e38c2296fb0599b0ad3b09135) | [vlink](https://youtu.be/n6yoi7sauC8?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
+    - [X] |륜| [slink](https://gist.github.com/brianrobo/0ab4fd9e38c2296fb0599b0ad3b09135) | [vlink](https://youtu.be/n6yoi7sauC8?list=PLKXddkE_aFmvznhoDYQfpKJXV9B3WuUMr) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
 
 ## DS1_Queue
   * [큐](https://www.acmicpc.net/problem/10845)
-    - [x] |륜| [slink](https://gist.github.com/brianrobo/8188d49d9d326051ef6870d5a56ba3eb) | [vlink](https://youtu.be/oFUfF535XqU) |
+    - [X] |륜| [slink](https://gist.github.com/brianrobo/8188d49d9d326051ef6870d5a56ba3eb) | [vlink](https://youtu.be/oFUfF535XqU) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [ ] |수| [slink]() | [vlink]() |
   * [조세퍼스](https://www.acmicpc.net/problem/1158)
@@ -68,11 +68,11 @@
 
 ## DP1
   * [1로 만들기](https://www.acmicpc.net/problem/1463)
-    - [x] |륜| [slink](https://gist.github.com/brianrobo/ea9acacdb9b143af1e26ec2f79e1d7a5) | [vlink](https://youtu.be/1cjux5lJgOg) |
+    - [X] |륜| [slink](https://gist.github.com/brianrobo/ea9acacdb9b143af1e26ec2f79e1d7a5) | [vlink](https://youtu.be/1cjux5lJgOg) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [X] |수| [slink](https://gist.github.com/yangsoochoi/58f2168c3b79de04eed476222efd42f9) | [vlink]() |
   * [2xn 타일링](https://www.acmicpc.net/problem/11726)
-    - [ ] |륜| [slink]() | [vlink]() |
+    - [X] |륜| [slink](https://gist.github.com/brianrobo/e5fc8dd3929fff41a7a7b2b64440f662) | [vlink](https://youtu.be/GzPLkZN2B6w) |
     - [ ] |윤| [slink]() | [vlink]() |
     - [X] |수| [slink](https://github.com/yangsoochoi/-/blob/master/2_n_%ED%83%80%EC%9D%BC%EB%A7%81.cpp) | [vlink]() |
   * [2xn 타일링2](https://www.acmicpc.net/problem/11727)
