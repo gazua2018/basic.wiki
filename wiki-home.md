@@ -74,7 +74,7 @@
   * [2xn 타일링](https://www.acmicpc.net/problem/11726)
     - [ ] |륜| [slink]() | [vlink]() |
     - [ ] |윤| [slink]() | [vlink]() |
-    - [ ] |수| [slink]() | [vlink]() |
+    - [X] |수| [slink](https://github.com/yangsoochoi/-/blob/master/2_n_%ED%83%80%EC%9D%BC%EB%A7%81.cpp) | [vlink]() |
   * [2xn 타일링2](https://www.acmicpc.net/problem/11727)
     - [ ] |륜| [slink]() | [vlink]() |
     - [ ] |윤| [slink]() | [vlink]() |
